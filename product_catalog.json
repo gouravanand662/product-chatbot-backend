@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "title": "Aurora Wireless Headphones",
+    "description": "Over-ear, noise-cancelling, 30h battery",
+    "price": 5999,
+    "brand": "Aurora",
+    "category": "headphones",
+    "tags": [
+      "wireless",
+      "noise-cancelling",
+      "bluetooth"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 2,
+    "title": "SwiftRun Running Shoes",
+    "description": "Lightweight, breathable mesh, great cushioning",
+    "price": 3499,
+    "brand": "SwiftRun",
+    "category": "shoes",
+    "tags": [
+      "running",
+      "sports",
+      "lightweight"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 3,
+    "title": "PixelMax Smartphone X1",
+    "description": "6.5\" AMOLED, 128GB, excellent camera",
+    "price": 19999,
+    "brand": "PixelMax",
+    "category": "phone",
+    "tags": [
+      "smartphone",
+      "camera",
+      "android"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 4,
+    "title": "HomeBrew Espresso Maker",
+    "description": "Compact espresso machine for home baristas",
+    "price": 8999,
+    "brand": "HomeBrew",
+    "category": "kitchen",
+    "tags": [
+      "coffee",
+      "kitchen",
+      "espresso"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 5,
+    "title": "AquaShield Smartwatch",
+    "description": "Waterproof, heart-rate, multi-sport tracking",
+    "price": 7999,
+    "brand": "AquaShield",
+    "category": "wearable",
+    "tags": [
+      "smartwatch",
+      "waterproof",
+      "fitness"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 6,
+    "title": "StudioPro USB Microphone",
+    "description": "USB condenser mic for streaming and podcasts",
+    "price": 4499,
+    "brand": "StudioPro",
+    "category": "audio",
+    "tags": [
+      "microphone",
+      "usb",
+      "streaming"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 7,
+    "title": "ComfySlate Tablet 10",
+    "description": "10\" tablet for media and light work",
+    "price": 12999,
+    "brand": "ComfySlate",
+    "category": "tablet",
+    "tags": [
+      "tablet",
+      "multimedia",
+      "android"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 8,
+    "title": "ZenNoise Earbuds",
+    "description": "In-ear earbuds with active noise cancelling",
+    "price": 2999,
+    "brand": "ZenNoise",
+    "category": "headphones",
+    "tags": [
+      "earbuds",
+      "wireless",
+      "noise-cancelling"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 9,
+    "title": "Traveler 40L Backpack",
+    "description": "Durable, water-resistant travel backpack",
+    "price": 2499,
+    "brand": "Traveler",
+    "category": "luggage",
+    "tags": [
+      "travel",
+      "backpack",
+      "durable"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 10,
+    "title": "GlowLight Desk Lamp",
+    "description": "Adjustable LED lamp with warm/cool modes",
+    "price": 1999,
+    "brand": "GlowLight",
+    "category": "home",
+    "tags": [
+      "lamp",
+      "led",
+      "desk"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 11,
+    "title": "BassBoost Portable Speaker",
+    "description": "Portable Bluetooth speaker with deep bass",
+    "price": 2299,
+    "brand": "BassBoost",
+    "category": "audio",
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "portable"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 12,
+    "title": "ArcticAir Mini Fridge",
+    "description": "Compact mini fridge for bedroom or office",
+    "price": 5499,
+    "brand": "ArcticAir",
+    "category": "appliance",
+    "tags": [
+      "fridge",
+      "compact",
+      "cooling"
+    ],
+    "rating": 3.9
+  }
+]

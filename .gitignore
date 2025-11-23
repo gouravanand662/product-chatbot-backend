@@ -1,0 +1,7 @@
+#Python
+_pycache_/
+*.pyc
+
+#Virtual environment
+venv/
+.env
